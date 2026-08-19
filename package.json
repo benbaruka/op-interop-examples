@@ -1,0 +1,39 @@
+{
+  "name": "op-interop-examples",
+  "version": "1.0.0",
+  "description": "Examples for op-interop-sdk — cross-chain messaging on Optimism Superchain",
+  "type": "module",
+  "scripts": {
+    "example:01": "tsx examples/01-basic-message/index.ts",
+    "example:02": "tsx examples/02-supersim-local/index.ts",
+    "example:03": "tsx examples/03-cross-chain-greeting/index.ts",
+    "example:04": "tsx examples/04-status-polling/index.ts",
+    "example:05": "tsx examples/05-error-handling/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "op-interop-sdk": "^0.1.0",
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benbaruka/op-interop-examples.git"
+  },
+  "keywords": [
+    "optimism",
+    "superchain",
+    "interop",
+    "cross-chain",
+    "typescript",
+    "examples"
+  ],
+  "license": "MIT"
+}
