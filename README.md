@@ -52,7 +52,7 @@ npm run example:05   # Any — read-only, no transactions
 
 - SDK: https://npmjs.com/package/op-interop-sdk
 - Source: https://github.com/benbaruka/op-interop-sdk
-- Docs: https://op-interop-sdk.vercel.app
+- Docs: https://op-interop-demo.vercel.app
 - Optimism interop docs: https://docs.optimism.io/stack/interop
 
 ## License
